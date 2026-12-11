@@ -299,6 +299,11 @@ export default defineConfig({
     port: 5273,
     strictPort: false,
     open: false,
+    watch: {
+      // 根目录的 zip 分发包会被 Windows 临时锁定，
+      // Vite 的 fs.watch 撞上 EBUSY 会直接让 dev server 崩溃，这里排除掉
+      ignored: ['**/*.zip', '**/dist/**'],
+    },
     proxy: {
       // 把前端的 /api/knsi/* 转发到知网主站 kns.cnki.net
       // 注意：别换成 search.cnki.com.cn（知网空间），那是免费的公开阅读站，

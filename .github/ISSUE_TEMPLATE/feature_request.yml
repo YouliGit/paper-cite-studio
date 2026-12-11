@@ -1,0 +1,29 @@
+name: 功能建议
+description: 提出新数据源、新排版样式或使用改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题
+      description: 描述场景，不要只写方案
+      placeholder: 我们学校要求参考文献用 1.5 倍行距、编号用方括号加空格，现在只能导出后手改
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你想到的做法
+      placeholder: 在「排版设置」里加一个行距预设下拉，导出时按选择生成
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternative
+    attributes:
+      label: 现在的替代办法
+      placeholder: 导出 Word 后手动改段落行距
+    validations:
+      required: false

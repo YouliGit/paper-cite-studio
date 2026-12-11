@@ -1,0 +1,70 @@
+name: Bug 报告
+description: 报告检索、格式化或导出中的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请尽量把信息填完整，能省掉一轮来回确认。
+        **不要在 Issue 里贴真实的知网 cookie。**
+
+  - type: dropdown
+    id: source
+    attributes:
+      label: 涉及的数据源
+      options:
+        - 中国知网
+        - OpenAlex
+        - Crossref
+        - 谷歌学术
+        - 粘贴导入
+        - 与数据源无关（格式化 / 导出 / 界面）
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 现象
+      description: 发生了什么，和预期有什么不同
+      placeholder: 搜索「区块链」返回 0 条，控制台报 403
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 数据源选中国知网
+        2. 输入「区块链」
+        3. 点查找
+        4. 看到验证码页
+    validations:
+      required: true
+
+  - type: input
+    id: node
+    attributes:
+      label: Node 版本
+      placeholder: node -v 的输出，例如 v20.11.0
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: 操作系统
+      placeholder: Windows 11 / macOS 14 / Ubuntu 22.04
+    validations:
+      required: true
+
+  - type: textarea
+    id: console
+    attributes:
+      label: 控制台报错或截图
+      description: 浏览器 DevTools 的 Console 输出，或界面截图
+      render: shell
+    validations:
+      required: false

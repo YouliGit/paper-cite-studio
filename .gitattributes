@@ -1,0 +1,28 @@
+# 统一行尾，避免 Windows / macOS / Linux 协作时整文件 diff
+
+* text=auto
+
+# Windows 批处理必须是 CRLF，否则 cmd 解析异常
+*.bat text eol=crlf
+
+# 明确声明文本文件
+*.js   text
+*.jsx  text
+*.mjs  text
+*.css  text
+*.html text
+*.json text
+*.md   text
+*.yml  text
+*.yaml text
+
+# 二进制文件不做转换
+*.docx binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.zip  binary
+
+# 锁文件不参与语言统计
+package-lock.json linguist-generated=true

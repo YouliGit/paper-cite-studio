@@ -1,10 +1,26 @@
 # 引文工坊 · Paper Cite Studio
 
+[![CI](https://github.com/YouliGit/paper-cite-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/YouliGit/paper-cite-studio/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Node](https://img.shields.io/badge/Node-%E2%89%A520-brightgreen.svg)](https://nodejs.org/)
+
 一个跑在本地的**参考文献工作台**。
 
 输入关键词 → 勾选文献 → 自动排成 GB/T 7714-2015 格式 → 导出排版好的 Word。
 
 不注册、不上传、数据只在你机器上流转。
+
+> 直接下载源码包：[`paper-cite-studio.zip`](paper-cite-studio.zip) ｜ 校验清单：[`SHA256SUMS.txt`](SHA256SUMS.txt)
+
+**文档导航**
+
+| 文档 | 内容 |
+|---|---|
+| [README](README.md) | 安装、使用、配置、已知限制 |
+| [CHANGELOG](CHANGELOG.md) | 版本变更记录 |
+| [CONTRIBUTING](CONTRIBUTING.md) | 开发约定、提交规范 |
+| [SECURITY](SECURITY.md) | 数据处理与凭证说明 |
+| [LICENSE](LICENSE) | MIT |
 
 ---
 
@@ -209,9 +225,10 @@ npm run preview    # 预览生产构建
 
 ### 测试
 
-两个纯函数测试，不联网：
+两个纯函数测试，不联网，CI 每次推送都会跑：
 
 ```bash
+npm test               # 一次跑完下面两个
 node test-format.mjs   # GB/T 7714 格式化，含边界用例
 node test-cnki.mjs     # 知网期号解析
 ```

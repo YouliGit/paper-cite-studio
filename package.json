@@ -1,13 +1,40 @@
 {
   "name": "paper-cite-studio",
+  "version": "0.3.0",
   "private": true,
-  "version": "0.1.0",
   "type": "module",
-  "description": "学术文献引用格式工作台",
+  "description": "本地参考文献工作台：四源检索 → 勾选 → GB/T 7714-2015 排版 → 导出 Word",
+  "keywords": [
+    "gbt7714",
+    "citation",
+    "bibliography",
+    "reference-manager",
+    "cnki",
+    "openalex",
+    "crossref",
+    "docx",
+    "word",
+    "react",
+    "vite"
+  ],
+  "license": "MIT",
+  "author": "YouliGit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YouliGit/paper-cite-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YouliGit/paper-cite-studio/issues"
+  },
+  "homepage": "https://github.com/YouliGit/paper-cite-studio#readme",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node test-format.mjs && node test-cnki.mjs"
   },
   "dependencies": {
     "docx": "^9.0.0",
