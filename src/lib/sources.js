@@ -38,7 +38,7 @@ export const SOURCES = [
     id: 'cnki',
     label: '中国知网',
     short: '知网',
-    note: '知网主站全库 · 每页 20 条 · 支持类型与排序',
+    note: '知网主站全库 · 每页 50 条 · 支持类型与排序',
     warning: '',
     pageSize: 20,
     types: CNKI_TYPES,
