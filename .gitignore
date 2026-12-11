@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+build/
+
+# 知网会话 cookie（含真实会话 ID，绝不能提交）
+.cnki-cookie.json
+
+# 本地环境变量
+.env
+.env.local
+.env.*.local
+
+# 编辑器与系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+npm-debug.log*
+
+# 内部交接文档，不对外公开
+AGENTS.md
+HANDOFF.md
